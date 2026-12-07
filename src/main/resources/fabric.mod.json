@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "autojump",
+  "version": "1.0.0",
+  "name": "AutoJump",
+  "description": "Skacze automatycznie co ustawioną liczbę sekund.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.autojump.AutoJumpClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.8",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
